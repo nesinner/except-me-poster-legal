@@ -1,9 +1,4 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><title>Authorization</title>
 <style>body{font:16px/1.6 system-ui,sans-serif;max-width:680px;margin:48px auto;padding:0 16px;color:#111}</style></head><body>
-<p id="m">Finishing authorization...</p>
-<script>
-// Passes the OAuth response to a receiver running on the owner's own computer.
-fetch('http://127.0.0.1:8766/cb' + location.search, {mode: 'no-cors'})
-  .then(function(){ document.getElementById('m').textContent = 'Done. You can close this tab.'; })
-  .catch(function(){ document.getElementById('m').textContent = 'Could not reach the local receiver.'; });
-</script></body></html>
+<p>Authorization finished. You can close this tab.</p>
+</body></html>
